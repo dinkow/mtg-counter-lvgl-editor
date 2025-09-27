@@ -1,0 +1,39 @@
+<globals>
+    <api>
+        <!-- Add <enumdefs> here -->
+    </api>
+
+    <consts>
+        <!-- Add <px>, <int>, <color> etc here -->
+    </consts>
+
+    <styles>
+        <!-- Add <style> tags here -->
+    </styles>
+
+    <subjects>
+        <!-- Add <int>, <string>, or <float> subjects here -->
+        <int name="cmd_life" value="40" />
+        <int name="power" value="1" />
+        <int name="toughness" value="1" />
+
+        <int name="mana_w" value="0" />
+        <int name="mana_u" value="0" />
+        <int name="mana_b" value="0" />
+        <int name="mana_r" value="0" />
+        <int name="mana_g" value="0" />
+        <int name="mana_c" value="0" />
+    </subjects>
+
+    <images>
+        <!-- Add <file> or <data> tags here -->
+    </images>
+
+    <fonts>
+        <!-- Add <bin> , <tiny_ttf>, <freetype> tags here -->
+        <bin name="pixel_large" as_file="false" src_path="fonts/Ithaca.ttf" size="240" range="" symbols="0123456789-" bpp="1" />
+        <bin name="pixel_med" as_file="false" src_path="fonts/Ithaca.ttf" size="190" range="" symbols="0123456789+-/" bpp="1" />
+        <bin name="pixel_sml" as_file="false" src_path="fonts/Ithaca.ttf" size="160" range="" symbols="0123456789+-/" bpp="1" />
+        <bin name="pixel_txt" as_file="false" src_path="fonts/Ithaca.ttf" size="80" range="" symbols="0123456789+-" bpp="1" />
+    </fonts>
+</globals>

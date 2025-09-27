@@ -1,0 +1,15 @@
+list(
+  APPEND
+  PROJECT_SOURCES
+  ${CMAKE_CURRENT_LIST_DIR}/components/column/column_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/row/row_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/components/step_btn/step_btn_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/screens/main/main_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/screens/power_toughness/power_toughness_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/screens/pt_counter/pt_counter_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/mtg_counter_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/ui.c
+  ${CMAKE_CURRENT_LIST_DIR}/mtg_counter.c
+  ${CMAKE_CURRENT_LIST_DIR}/fonts/pixel_large_data.c
+  ${CMAKE_CURRENT_LIST_DIR}/fonts/pixel_med_data.c
+  ${CMAKE_CURRENT_LIST_DIR}/fonts/pixel_sml_data.c)

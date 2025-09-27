@@ -1,0 +1,22 @@
+<component>
+    <api>
+        <prop name="subject" type="subject" />
+        <prop name="color" type="color" />
+        <prop name="step" type="int" />
+        <prop name="long_step" type="int"/>
+        <prop name="min" type="int" default="-20000" />
+        <prop name="max" type="int" default="20000" />
+    </api>
+
+    <styles>
+        <style name="main" text_font="pixel_txt" />
+    </styles>
+
+    <view>
+        <style name="main" />
+        <column>
+            <lv_label bind_text="mana_w" /> <!--CHANGE THIS WHEN DONE-->
+        </column>
+    </view>
+
+</component>
